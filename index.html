@@ -1,0 +1,1763 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الصيغة الثلاثية للمنتجات اللاصقة | FORMULA-3 / FAP</title>
+  <style>
+    :root {
+      --primary: #66b22e;
+      --primary-hover: #529123;
+      --primary-soft: #eef7e6;
+      --accent: #3d4346;
+      --accent-soft: #f1f3f4;
+      --bg-page: #f6f8f5;
+      --bg-card: #ffffff;
+      --bg-soft: #f1f3f4;
+      --text-main: #222629;
+      --text-muted: #5c6469;
+      --border-light: #dfe4e0;
+      --danger: #dc2626;
+      --warning-bg: #fef3c7;
+      --warning-text: #92400e;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 3px rgba(34, 38, 41, 0.08);
+      --shadow-md: 0 10px 25px rgba(34, 38, 41, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+    }
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .brand-logo svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .brand-text h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .brand-text p {
+      margin: 0;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .hero-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .hero-logo-card {
+      width: 96px;
+      height: 96px;
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      flex-shrink: 0;
+    }
+    .hero-logo-card svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text-main);
+      border-color: var(--border-light);
+    }
+    .btn-outline:hover { background: var(--bg-soft); }
+    .btn-dark {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-sales-active {
+      background: #b45309;
+      color: #ffffff;
+    }
+
+    /* Hero */
+    .hero-section {
+      margin: 18px 0;
+      background: linear-gradient(135deg, #2d3235 0%, #3d4346 60%, #4b7d26 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--shadow-md);
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(102, 178, 46, 0.25);
+      color: #b7eb8f;
+      border: 1px solid rgba(183, 235, 143, 0.45);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .hero-section h2 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 900;
+    }
+    .hero-section p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 13.5px;
+      max-width: 650px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 12px;
+      text-align: center;
+      min-width: 105px;
+    }
+    .stat-pill strong {
+      display: block;
+      font-size: 16px;
+      color: #86efac;
+    }
+
+    /* Main Grid */
+    .main-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      padding-bottom: 40px;
+    }
+    @media (min-width: 980px) {
+      .main-layout {
+        grid-template-columns: 1.55fr 1fr;
+        align-items: start;
+      }
+    }
+
+    /* Cards */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+    .card-title {
+      margin: 0 0 12px;
+      font-size: 15.5px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Filter */
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .input, .select, .textarea {
+      width: 100%;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-family: inherit;
+      background: #ffffff;
+      color: var(--text-main);
+      outline: none;
+    }
+    .input:focus, .select:focus, .textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+    }
+    .categories-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .cat-btn {
+      border: 1px solid var(--border-light);
+      background: var(--bg-soft);
+      color: var(--text-main);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .cat-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Products Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .product-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+    .product-media {
+      position: relative;
+      width: 100%;
+      height: 170px;
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 6px;
+    }
+    .product-media img,
+    .product-media svg {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .upload-photo-btn {
+      position: absolute;
+      bottom: 6px;
+      left: 6px;
+      background: rgba(34, 38, 41, 0.82);
+      color: #ffffff;
+      border: none;
+      border-radius: 7px;
+      padding: 3px 8px;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .upload-photo-btn:hover { background: var(--primary); }
+    .product-cat-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary-hover);
+    }
+    .product-name {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .product-desc {
+      margin: 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      min-height: 36px;
+    }
+    .product-price {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--primary-hover);
+    }
+    .qty-add-row {
+      display: flex;
+      gap: 8px;
+      margin-top: auto;
+    }
+    .qty-add-row .input {
+      width: 68px;
+      text-align: center;
+      padding: 7px;
+    }
+    .qty-add-row .btn {
+      flex: 1;
+    }
+
+    /* Cart */
+    .cart-empty {
+      text-align: center;
+      padding: 18px 10px;
+      color: var(--text-muted);
+      font-size: 13px;
+      background: var(--bg-soft);
+      border-radius: 12px;
+    }
+    .cart-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 12.5px;
+    }
+    .cart-item:last-child { border-bottom: none; }
+    .cart-item-info strong { display: block; font-size: 13px; }
+    .cart-item-info span { color: var(--text-muted); font-size: 11.5px; }
+    .cart-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .mini-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      border: 1px solid var(--border-light);
+      background: #ffffff;
+      cursor: pointer;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .summary-box {
+      background: var(--bg-soft);
+      border-radius: 12px;
+      padding: 12px;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+    .summary-row.total {
+      border-top: 1px solid var(--border-light);
+      padding-top: 8px;
+      margin-top: 8px;
+      margin-bottom: 0;
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--primary-hover);
+    }
+
+    /* Fulfillment toggle */
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .mode-btn {
+      border: 1.5px solid var(--border-light);
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 12.5px;
+      font-family: inherit;
+    }
+    .mode-btn.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-hover);
+    }
+    .form-group { margin-bottom: 10px; }
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--text-main);
+    }
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    @media (max-width: 520px) {
+      .form-grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .sales-banner {
+      background: var(--warning-bg);
+      color: var(--warning-text);
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    /* Receipt & Invoice */
+    .receipt-card {
+      background: #ffffff;
+      border: 2px solid var(--primary);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-md);
+    }
+    .receipt-badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-hover);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .pickup-code-box {
+      background: var(--primary-soft);
+      border: 1.5px dashed var(--primary);
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+      margin: 10px 0;
+    }
+    .pickup-code-box strong {
+      display: block;
+      font-size: 20px;
+      letter-spacing: 1.5px;
+      color: var(--primary-hover);
+    }
+    .info-box {
+      background: var(--bg-soft);
+      border-radius: 10px;
+      padding: 10px;
+      font-size: 12px;
+      margin: 8px 0;
+    }
+    .invoice-header-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1.5px solid var(--border-light);
+    }
+    .invoice-company-mini {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .invoice-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+      font-size: 12px;
+    }
+    .invoice-table th, .invoice-table td {
+      padding: 7px 6px;
+      border-bottom: 1px solid var(--border-light);
+      text-align: start;
+    }
+    .invoice-table th {
+      background: var(--bg-soft);
+      font-weight: 800;
+    }
+
+    /* History */
+    .history-item {
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+    }
+    .history-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-weight: 800;
+    }
+    .pill-sales {
+      display: inline-block;
+      background: var(--warning-bg);
+      color: var(--warning-text);
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 999px;
+      margin-inline-start: 4px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-box {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 640px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid var(--primary);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      z-index: 10001;
+      display: none;
+      box-shadow: var(--shadow-md);
+    }
+    .toast.show { display: block; }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-light);
+      background: #ffffff;
+      padding: 18px 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    @media print {
+      .site-header, .hero-section, .filter-card, .products-grid, .site-footer, .toast, .no-print, .cart-card, .history-card {
+        display: none !important;
+      }
+      body { background: #ffffff; }
+      .main-layout { display: block; }
+      .modal-backdrop { position: static; background: none; padding: 0; }
+      .modal-box { border: none; box-shadow: none; max-height: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-label="FAP Logo">
+          <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(110,66) rotate(45)">
+              <rect x="-46" y="-46" width="30.6" height="30.6" fill="#66b22e"/>
+              <rect x="-15.4" y="-46" width="30.6" height="30.6" fill="#3d4346"/>
+              <rect x="15.2" y="-46" width="30.8" height="30.6" fill="#66b22e"/>
+              <rect x="-46" y="-15.4" width="30.6" height="30.6" fill="#3d4346"/>
+              <rect x="-15.4" y="-15.4" width="30.6" height="30.6" fill="#66b22e"/>
+              <rect x="15.2" y="-15.4" width="30.8" height="30.6" fill="#3d4346"/>
+              <rect x="-46" y="15.2" width="30.6" height="30.8" fill="#66b22e"/>
+              <rect x="-15.4" y="15.2" width="30.6" height="30.8" fill="#3d4346"/>
+              <rect x="15.2" y="15.2" width="30.8" height="30.8" fill="#66b22e"/>
+            </g>
+            <path d="M68,125 C72,110 80,98 76,88 C70,84 65,80 72,76 C66,70 72,62 78,60 C74,52 80,44 88,42 C90,34 96,28 100,26 C103,31 104,35 104,39 C112,41 120,46 128,48 C134,50 138,54 136,60 C134,64 128,65 120,63 C112,61 108,65 108,71 C108,78 115,82 122,78 C132,70 144,62 156,64 C166,66 172,72 170,79 C168,85 160,84 156,79 C152,75 144,75 136,81 C128,88 124,95 128,100 C136,92 146,88 154,94 C160,100 162,110 158,120 C155,126 146,126 146,118 C146,110 144,104 138,102 C132,102 128,112 130,125 Z" fill="#ffffff"/>
+            <text x="110" y="168" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="52" font-weight="900" fill="#66b22e" letter-spacing="2">FAP</text>
+            <text x="110" y="191" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#222629">Trust with strong bond</text>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 id="brandTitle">الصيغة الثلاثية للمنتجات اللاصقة</h1>
+          <p id="brandSubtitle">FORMULA-3 ADHESIVE PRODUCTS • Trust with strong bond</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="distributorBtn" class="btn btn-outline">انضم كموزع</button>
+        <button type="button" id="salesModeBtn" class="btn btn-dark">وضع المبيعات</button>
+        <button type="button" id="langToggleBtn" class="btn btn-outline">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-section">
+      <div class="hero-brand-row">
+        <div class="hero-logo-card" aria-hidden="true">
+          <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(110,66) rotate(45)">
+              <rect x="-46" y="-46" width="30.6" height="30.6" fill="#66b22e"/>
+              <rect x="-15.4" y="-46" width="30.6" height="30.6" fill="#3d4346"/>
+              <rect x="15.2" y="-46" width="30.8" height="30.6" fill="#66b22e"/>
+              <rect x="-46" y="-15.4" width="30.6" height="30.6" fill="#3d4346"/>
+              <rect x="-15.4" y="-15.4" width="30.6" height="30.6" fill="#66b22e"/>
+              <rect x="15.2" y="-15.4" width="30.8" height="30.6" fill="#3d4346"/>
+              <rect x="-46" y="15.2" width="30.6" height="30.8" fill="#66b22e"/>
+              <rect x="-15.4" y="15.2" width="30.6" height="30.8" fill="#3d4346"/>
+              <rect x="15.2" y="15.2" width="30.8" height="30.8" fill="#66b22e"/>
+            </g>
+            <path d="M68,125 C72,110 80,98 76,88 C70,84 65,80 72,76 C66,70 72,62 78,60 C74,52 80,44 88,42 C90,34 96,28 100,26 C103,31 104,35 104,39 C112,41 120,46 128,48 C134,50 138,54 136,60 C134,64 128,65 120,63 C112,61 108,65 108,71 C108,78 115,82 122,78 C132,70 144,62 156,64 C166,66 172,72 170,79 C168,85 160,84 156,79 C152,75 144,75 136,81 C128,88 124,95 128,100 C136,92 146,88 154,94 C160,100 162,110 158,120 C155,126 146,126 146,118 C146,110 144,104 138,102 C132,102 128,112 130,125 Z" fill="#ffffff"/>
+            <text x="110" y="168" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="52" font-weight="900" fill="#66b22e" letter-spacing="2">FAP</text>
+            <text x="110" y="191" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#222629">Trust with strong bond</text>
+          </svg>
+        </div>
+        <div>
+          <span class="hero-badge" id="heroBadge">مصنع بركاء — سلطنة عُمان</span>
+          <h2 id="heroTitle">مواد البناء واللصق والعزل بجودة عالمية</h2>
+          <p id="heroDesc">اختر منتجاتك وعبواتك مباشرة من المصنع، وادفع أونلاين أو اطلب عبر مندوب المبيعات، مع خيار الاستلام من المصنع أو التوصيل لجميع ولايات السلطنة.</p>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill"><strong id="statProducts">20+</strong><span id="statProductsLabel">منتج معتمد</span></div>
+        <div class="stat-pill"><strong>63</strong><span id="statWilayatsLabel">ولاية بالتوصيل</span></div>
+        <div class="stat-pill"><strong>100%</strong><span id="statOmaniLabel">صناعة عُمانية</span></div>
+      </div>
+    </section>
+
+    <input type="file" id="productImagePicker" accept="image/*" style="display:none;" />
+
+    <div class="main-layout">
+      <!-- Right/Left: Catalog -->
+      <section>
+        <div class="card filter-card">
+          <div class="search-row">
+            <input type="search" id="searchInput" class="input" placeholder="ابحث باسم المنتج أو الاستخدام..." />
+          </div>
+          <div class="categories-bar" id="categoriesBar"></div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </section>
+
+      <!-- Sidebar: Cart, Checkout, Receipt, History -->
+      <aside>
+        <div id="receiptSection" style="display: none;"></div>
+
+        <div class="card cart-card">
+          <h3 class="card-title">
+            <span id="cartTitle">سلة المشتريات</span>
+            <span id="cartCountBadge" style="font-size:12px; color:var(--primary-hover);">0</span>
+          </h3>
+
+          <div id="salesBanner" class="sales-banner" style="display: none;"></div>
+          <div id="cartItemsContainer"></div>
+
+          <div class="summary-box">
+            <div class="summary-row"><span id="lblSubtotal">المجموع الفرعي</span><strong id="valSubtotal">0.000 ر.ع</strong></div>
+            <div class="summary-row"><span id="lblWeight">إجمالي الوزن</span><strong id="valWeight">0 كجم</strong></div>
+            <div class="summary-row"><span id="lblDeliveryFee">رسوم التوصيل</span><strong id="valDeliveryFee">0.000 ر.ع</strong></div>
+            <div class="summary-row"><span id="lblVat">ضريبة القيمة المضافة (5%)</span><strong id="valVat">0.000 ر.ع</strong></div>
+            <div class="summary-row total"><span id="lblGrandTotal">الإجمالي النهائي</span><span id="valGrandTotal">0.000 ر.ع</span></div>
+          </div>
+
+          <form id="checkoutForm" style="margin-top: 14px;">
+            <div class="mode-switch">
+              <button type="button" id="modePickupBtn" class="mode-btn active">استلام من المصنع</button>
+              <button type="button" id="modeDeliveryBtn" class="mode-btn">توصيل للعميل</button>
+            </div>
+
+            <div id="salesRepField" class="form-group" style="display: none;">
+              <label for="salesRepName" id="lblSalesRep">اسم مندوب المبيعات *</label>
+              <input type="text" id="salesRepName" class="input" placeholder="مثال: أحمد البلوشي" />
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="customerName" id="lblCustomerName">اسم العميل / الشركة *</label>
+                <input type="text" id="customerName" class="input" required />
+              </div>
+              <div class="form-group">
+                <label for="customerPhone" id="lblCustomerPhone">رقم الهاتف *</label>
+                <input type="tel" id="customerPhone" class="input" required placeholder="+968 9XXXXXXX" />
+              </div>
+            </div>
+
+            <div id="pickupFields">
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="pickupDate" id="lblPickupDate">تاريخ الاستلام *</label>
+                  <input type="date" id="pickupDate" class="input" />
+                </div>
+                <div class="form-group">
+                  <label for="pickupSlot" id="lblPickupSlot">الفترة</label>
+                  <select id="pickupSlot" class="select">
+                    <option value="morning">صباحاً (8:00 - 12:30)</option>
+                    <option value="afternoon">مساءً (13:30 - 17:00)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div id="deliveryFields" style="display: none;">
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="governorateSelect" id="lblGov">المحافظة *</label>
+                  <select id="governorateSelect" class="select"></select>
+                </div>
+                <div class="form-group">
+                  <label for="wilayatSelect" id="lblWilayat">الولاية *</label>
+                  <select id="wilayatSelect" class="select"></select>
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="propertyType" id="lblPropType">نوع العقار</label>
+                  <select id="propertyType" class="select">
+                    <option value="house">منزل / فيلا</option>
+                    <option value="shop">محل / متجر</option>
+                    <option value="site">موقع بناء / مشروع</option>
+                    <option value="warehouse">مستودع</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="areaInput" id="lblArea">المنطقة / القرية</label>
+                  <input type="text" id="areaInput" class="input" />
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="streetInput" id="lblStreet">الشارع</label>
+                  <input type="text" id="streetInput" class="input" />
+                </div>
+                <div class="form-group">
+                  <label for="buildingInput" id="lblBuilding">رقم المنزل / المحل / القطعة</label>
+                  <input type="text" id="buildingInput" class="input" />
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="wayInput" id="lblWay">رقم السكة</label>
+                  <input type="text" id="wayInput" class="input" />
+                </div>
+                <div class="form-group">
+                  <label for="landmarkInput" id="lblLandmark">أقرب معلم</label>
+                  <input type="text" id="landmarkInput" class="input" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="mapsLinkInput" id="lblMaps">رابط خرائط جوجل (اختياري)</label>
+                <input type="url" id="mapsLinkInput" class="input" placeholder="https://maps.google.com/..." />
+              </div>
+              <div class="form-group">
+                <label for="deliveryNotesInput" id="lblNotes">ملاحظات للسائق</label>
+                <textarea id="deliveryNotesInput" class="textarea" rows="2"></textarea>
+              </div>
+            </div>
+
+            <div class="form-group" id="paymentMethodGroup">
+              <label for="paymentMethod" id="lblPayment">طريقة الدفع</label>
+              <select id="paymentMethod" class="select">
+                <option value="omannet">عُمان نت / بطاقة بنكية</option>
+                <option value="visa">فيزا / ماستركارد</option>
+                <option value="applepay">Apple Pay</option>
+              </select>
+            </div>
+
+            <button type="submit" id="submitOrderBtn" class="btn btn-primary" style="width:100%; padding:11px;">إتمام الطلب وإصدار الفاتورة</button>
+          </form>
+        </div>
+
+        <div class="card history-card">
+          <h3 class="card-title">
+            <span id="historyTitle">سجل الطلبات</span>
+            <span id="ordersCountBadge" style="font-size:12px; color:var(--text-muted);">0</span>
+          </h3>
+          <div id="orderHistoryList"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <strong id="footerCompany">الصيغة الثلاثية للمنتجات اللاصقة (FORMULA-3 / FAP)</strong> — PB No: 16, PC 311, Barka, Sultanate of Oman • Tel: +968 26881266 • Ph: +968 94107693 • sales@formula3-oman.com
+    </div>
+  </footer>
+
+  <!-- Invoice Modal -->
+  <div id="invoiceModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div id="invoiceModalContent"></div>
+      <div class="no-print" id="invoiceModalActions" style="margin-top:14px; display:flex; gap:8px; flex-wrap:wrap;"></div>
+    </div>
+  </div>
+
+  <!-- Distributor Modal -->
+  <div id="distributorModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px;">
+        <h3 id="distTitle" style="margin:0; font-size:16px; font-weight:800;">انضم كمحل / موزع معتمد لمنتجات FAP</h3>
+        <button type="button" id="closeDistributorModalBtn" class="btn btn-outline" style="padding:5px 10px; font-size:12px;">إغلاق</button>
+      </div>
+      <p id="distDesc" style="margin:0 0 14px; font-size:13px; color:var(--text-muted);">
+        هل تملك محل مواد بناء أو مستودعاً في سلطنة عُمان؟ سجل بياناتك وسيتواصل معك فريق المبيعات لتزويدك بأسعار الجملة والكتالوج المعتمد.
+      </p>
+      <form id="distributorForm">
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="distShopName" id="lblDistShopName">اسم المحل / الشركة *</label>
+            <input type="text" id="distShopName" class="input" required />
+          </div>
+          <div class="form-group">
+            <label for="distOwnerName" id="lblDistOwnerName">اسم المالك / المسؤول *</label>
+            <input type="text" id="distOwnerName" class="input" required />
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="distPhone" id="lblDistPhone">رقم الهاتف / واتساب *</label>
+            <input type="tel" id="distPhone" class="input" required placeholder="+968 9XXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="distCrNumber" id="lblDistCr">رقم السجل التجاري (اختياري)</label>
+            <input type="text" id="distCrNumber" class="input" />
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="distGov" id="lblDistGov">المحافظة *</label>
+            <select id="distGov" class="select"></select>
+          </div>
+          <div class="form-group">
+            <label for="distWilayat" id="lblDistWilayat">الولاية / المنطقة *</label>
+            <input type="text" id="distWilayat" class="input" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="distNotes" id="lblDistNotes">المنتجات المطلوبة أو ملاحظات إضافية</label>
+          <textarea id="distNotes" class="textarea" rows="2"></textarea>
+        </div>
+        <button type="submit" id="distSubmitBtn" class="btn btn-primary" style="width:100%; padding:11px;">إرسال طلب الانضمام كموزع</button>
+      </form>
+      <div id="distRequestsList" style="margin-top:14px;"></div>
+    </div>
+  </div>
+
+  <!-- Sales PIN Modal -->
+  <div id="salesPinModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:380px;">
+      <h3 id="pinModalTitle" style="margin:0 0 8px;">دخول مندوب المبيعات</h3>
+      <p id="pinModalDesc" style="margin:0 0 12px; font-size:12.5px; color:var(--text-muted);">أدخل رمز الدخول لتفعيل الطلب بدون دفع أونلاين (الرمز التجريبي: FAP2026)</p>
+      <input type="password" id="salesPinInput" class="input" placeholder="FAP2026" style="margin-bottom:10px;" />
+      <div style="display:flex; gap:8px;">
+        <button type="button" id="confirmPinBtn" class="btn btn-primary" style="flex:1;">تفعيل</button>
+        <button type="button" id="cancelPinBtn" class="btn btn-outline" style="flex:1;">إلغاء</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const SALES_PIN = 'FAP2026';
+      const VAT_RATE = 0.05;
+
+      const CATEGORIES = [
+        { id: 'all', ar: 'الكل', en: 'All' },
+        { id: 'tile', ar: 'لاصق البلاط والجراوت', en: 'Tile Adhesives & Grouts' },
+        { id: 'bonding', ar: 'مواد الربط', en: 'Bonding Agents' },
+        { id: 'waterproof', ar: 'العزل المائي', en: 'Waterproofing' },
+        { id: 'grouts', ar: 'الجراوت وملاط الإصلاح', en: 'Grouts & Repair' },
+        { id: 'paints', ar: 'الدهانات والإيبوكسي', en: 'Paints & Epoxy' },
+        { id: 'solvents', ar: 'المذيبات والحشوات', en: 'Solvents & Fillers' }
+      ];
+
+      const PRODUCTS = [
+        { id: 'cermofix', image: 'images/cermofix.jpeg', hasUploadedPhoto: true, cat: 'tile', name: 'FAP CERMOFIX', desc: { ar: 'لاصق بلاط بوليمري عالي الأداء للاستخدام الداخلي والخارجي.', en: 'High performance polymer modified tile adhesive.' }, packs: [{ ar: 'كيس 25 كجم (رمادي)', en: '25kg Bag (Grey)', price: 3.5, weight: 25 }, { ar: 'كيس 20 كجم (أبيض)', en: '20kg Bag (White)', price: 4.0, weight: 20 }] },
+        { id: 'heavyfix', image: 'images/heavyfix.jpeg', hasUploadedPhoto: true, cat: 'tile', name: 'FAP HEAVY FIX HD (C2TE)', desc: { ar: 'لاصق قوي للرخام والجرانيت والأحجار الطبيعية والبورسلين.', en: 'High strength adhesive for marble, granite & natural stone.' }, packs: [{ ar: 'كيس 25 كجم (رمادي)', en: '25kg Bag (Grey)', price: 4.8, weight: 25 }, { ar: 'كيس 20 كجم (أبيض)', en: '20kg Bag (White)', price: 5.5, weight: 20 }] },
+        { id: 'marboflex', image: 'images/marboflex.jpeg', hasUploadedPhoto: true, cat: 'tile', name: 'FAP MARBOFLEX', desc: { ar: 'لاصق مرن خاص بالرخام والجرانيت والأحجار الطبيعية.', en: 'Flexible polymer modified adhesive for marble & granite.' }, packs: [{ ar: 'كيس 20 كجم (أبيض)', en: '20kg Bag (White)', price: 6.2, weight: 20 }] },
+        { id: 'tilefix', image: 'images/tilefix.jpeg', hasUploadedPhoto: true, cat: 'tile', name: 'FAP TILEFIX', desc: { ar: 'لاصق بلاط أسمنتي للاستخدام الداخلي.', en: 'Ready mix cement based tile adhesive for internal use.' }, packs: [{ ar: 'كيس 25 كجم (رمادي)', en: '25kg Bag (Grey)', price: 2.6, weight: 25 }, { ar: 'كيس 20 كجم (أبيض)', en: '20kg Bag (White)', price: 3.0, weight: 20 }] },
+        { id: 'latexta', image: 'images/latexta.jpeg', hasUploadedPhoto: true, cat: 'tile', name: 'FAP LATEX TILE ADHESIVE', desc: { ar: 'لاصق مكونان مرن ومقاوم للماء للمسابح والحمامات.', en: 'Two-component flexible waterproof tile adhesive.' }, packs: [{ ar: 'طقم 30 كجم (25+5)', en: '30kg Set (25+5)', price: 11.5, weight: 30 }] },
+        { id: 'superflex', image: 'images/superflex.jpeg', hasUploadedPhoto: true, cat: 'tile', name: 'FAP SUPERFLEX TA', desc: { ar: 'لاصق مرن متعدد الاستخدامات للمناطق الرطبة والمسابح.', en: 'Flexible cementitious tile adhesive for pools & floors.' }, packs: [{ ar: 'كيس 20 كجم', en: '20kg Bag', price: 7.5, weight: 20 }] },
+        { id: 'tilejoint_ultra', image: 'images/tilejoint_ultra.jpeg', hasUploadedPhoto: true, cat: 'tile', name: 'FAP TILE JOINT ULTRA', desc: { ar: 'فواصل بلاط مضادة للفطريات ومقاومة للماء.', en: 'Antifungal cementitious tile joint filler.' }, packs: [{ ar: 'كيس 5 كجم', en: '5kg Bag', price: 2.2, weight: 5 }, { ar: 'كيس 20 كجم', en: '20kg Bag', price: 7.5, weight: 20 }] },
+        { id: 'epofix', image: 'images/epofix.jpeg', hasUploadedPhoto: true, cat: 'tile', name: 'FAP EPOFIX', desc: { ar: 'لاصق وجراوت إيبوكسي مقاوم للكيماويات (3 مكونات).', en: 'Chemical resistant 3-part epoxy tile adhesive & grout.' }, packs: [{ ar: 'طقم 2.5 كجم', en: '2.5kg Set', price: 12.0, weight: 2.5 }, { ar: 'طقم 8 كجم', en: '8kg Set', price: 34.0, weight: 8 }] },
+        { id: 'latexbond', image: 'images/latexbond.jpeg', hasUploadedPhoto: true, cat: 'bonding', name: 'FAP LATEX BOND', desc: { ar: 'مادة ربط وتقوية ومقاومة للماء للخرسانة واللياسة.', en: 'Multipurpose SBR admixture and bonding agent.' }, packs: [{ ar: 'جالون 5 لتر', en: '5L Pail', price: 6.5, weight: 5 }, { ar: 'درام 20 لتر', en: '20L Drum', price: 22.0, weight: 20 }] },
+        { id: 'pvabond', image: 'images/pvabond.jpeg', hasUploadedPhoto: true, cat: 'bonding', name: 'FAP PVA BOND 50', desc: { ar: 'مادة ربط متعددة الاستخدامات ومثبت للأسطح.', en: 'Multipurpose PVA bonding agent and sealer.' }, packs: [{ ar: 'جالون 5 لتر', en: '5L Pail', price: 4.5, weight: 5 }, { ar: 'درام 20 لتر', en: '20L Drum', price: 15.0, weight: 20 }] },
+        { id: 'bituproof', cat: 'waterproof', name: 'FAP BITUPROOF', desc: { ar: 'طلاء أولي قاري (برايمر) مع المذيبات.', en: 'Solvent based bitumen primer.' }, packs: [{ ar: 'درام 15 لتر', en: '15L Drum', price: 11.0, weight: 15 }, { ar: 'درام 20 لتر', en: '20L Drum', price: 14.0, weight: 20 }] },
+        { id: 'cotebe', cat: 'waterproof', name: 'FAP COTE BE', desc: { ar: 'مستحلب قار بارد للعزل المائي للأساسات والأسطح.', en: 'Cold applied bitumen emulsion waterproofing.' }, packs: [{ ar: 'درام 15 لتر', en: '15L Drum', price: 9.5, weight: 15 }] },
+        { id: 'aquaproof', cat: 'waterproof', name: 'FAP AQUAPROOF 100', desc: { ar: 'طلاء عازل للماء أكريليك مرن للأسطح.', en: 'Elastomeric acrylic waterproof coating.' }, packs: [{ ar: 'عبوة 5 كجم', en: '5kg Pail', price: 5.5, weight: 5 }, { ar: 'عبوة 20 كجم', en: '20kg Pail', price: 18.0, weight: 20 }] },
+        { id: 'roofmaestro', cat: 'waterproof', name: 'ROOFMAESTRO', desc: { ar: 'عازل مائي أكريليك مدعّم بالألياف للأسطح القديمة والجديدة.', en: 'Fibre reinforced elastomeric roof waterproof coating.' }, packs: [{ ar: 'عبوة 20 كجم', en: '20kg Pail', price: 21.0, weight: 20 }] },
+        { id: 'acrocote', cat: 'waterproof', name: 'FAP ACROCOTE', desc: { ar: 'عازل مائي أسمنتي مرن مكونان للخزانات والمسابح.', en: '2K flexible cementitious waterproof coating.' }, packs: [{ ar: 'طقم 20 كجم (15+5)', en: '20kg Set (15+5)', price: 13.5, weight: 20 }] },
+        { id: 'nanogrout', cat: 'grouts', name: 'FAP NANO GROUT GP', desc: { ar: 'جراوت أسمنتي غير منكمش عالي المقاومة.', en: 'Non-shrink cementitious general purpose grout.' }, packs: [{ ar: 'كيس 25 كجم', en: '25kg Bag', price: 4.9, weight: 25 }] },
+        { id: 'recohs', cat: 'grouts', name: 'FAP RECO HS', desc: { ar: 'ملاط إصلاح إنشائي عالي القوة مدعّم بالألياف.', en: 'Fiber reinforced high strength structural repair mortar.' }, packs: [{ ar: 'كيس 25 كجم', en: '25kg Bag', price: 7.2, weight: 25 }] },
+        { id: 'floorguard', cat: 'paints', name: 'FAP FLOOR GUARD', desc: { ar: 'طلاء أرضيات إيبوكسي خالٍ من المذيبات.', en: 'Solvent free epoxy based floor coating.' }, packs: [{ ar: 'طقم 5 لتر', en: '5L Set', price: 24.0, weight: 7 }, { ar: 'طقم 18 لتر', en: '18L Set', price: 78.0, weight: 24 }] },
+        { id: 'thinner', cat: 'solvents', name: 'FAP LACQUER THINNER', desc: { ar: 'مذيب متعدد الاستخدامات للتنظيف وتخفيف الدهانات.', en: 'Multi purpose lacquer thinner solvent.' }, packs: [{ ar: 'جالون 1 USG', en: '1 USG Can', price: 2.8, weight: 3.5 }, { ar: 'جالون 5 USG', en: '5 USG Drum', price: 12.0, weight: 16 }] },
+        { id: 'filler', cat: 'solvents', name: 'FAP FILLER', desc: { ar: 'حشوة أسمنتية لإصلاح الشقوق والتشققات.', en: 'Cementitious crack repair filler.' }, packs: [{ ar: 'كيس 1 كجم', en: '1kg Bag', price: 1.0, weight: 1 }, { ar: 'كيس 20 كجم', en: '20kg Bag', price: 6.5, weight: 20 }] }
+      ];
+
+      const OMAN_REGIONS = [
+        { ar: 'محافظة جنوب الباطنة', en: 'Al Batinah South Governorate', baseFee: 4, wilayats: [{ ar: 'بركاء', en: 'Barka' }, { ar: 'المصنعة', en: 'Al Musannah' }, { ar: 'الرستاق', en: 'Ar Rustaq' }, { ar: 'نخل', en: 'Nakhal' }, { ar: 'وادي المعاول', en: 'Wadi Al Maawil' }, { ar: 'العوابي', en: 'Al Awabi' }] },
+        { ar: 'محافظة مسقط', en: 'Muscat Governorate', baseFee: 6, wilayats: [{ ar: 'السيب', en: 'As Seeb' }, { ar: 'بوشر', en: 'Bawshar' }, { ar: 'مطرح', en: 'Muttrah' }, { ar: 'مسقط', en: 'Muscat' }, { ar: 'العامرات', en: 'Al Amarat' }, { ar: 'قريات', en: 'Qurayyat' }] },
+        { ar: 'محافظة شمال الباطنة', en: 'Al Batinah North Governorate', baseFee: 8, wilayats: [{ ar: 'السويق', en: 'As Suwayq' }, { ar: 'الخابورة', en: 'Al Khaburah' }, { ar: 'صحم', en: 'Saham' }, { ar: 'صحار', en: 'Sohar' }, { ar: 'لوى', en: 'Liwa' }, { ar: 'شناص', en: 'Shinas' }] },
+        { ar: 'محافظة الداخلية', en: 'Ad Dakhiliyah Governorate', baseFee: 10, wilayats: [{ ar: 'نزوى', en: 'Nizwa' }, { ar: 'سمائل', en: 'Samail' }, { ar: 'بدبد', en: 'Bidbid' }, { ar: 'إزكي', en: 'Izki' }, { ar: 'بهلاء', en: 'Bahla' }, { ar: 'الحمراء', en: 'Al Hamra' }, { ar: 'أدم', en: 'Adam' }, { ar: 'منح', en: 'Manah' }, { ar: 'الجبل الأخضر', en: 'Al Jabal Al Akhdar' }] },
+        { ar: 'محافظة البريمي', en: 'Al Buraimi Governorate', baseFee: 12, wilayats: [{ ar: 'البريمي', en: 'Al Buraimi' }, { ar: 'محضة', en: 'Mahdah' }, { ar: 'السنينة', en: 'As Sunaynah' }] },
+        { ar: 'محافظة الظاهرة', en: 'Ad Dhahirah Governorate', baseFee: 12, wilayats: [{ ar: 'عبري', en: 'Ibri' }, { ar: 'ينقل', en: 'Yanqul' }, { ar: 'ضنك', en: 'Dhank' }] },
+        { ar: 'محافظة شمال الشرقية', en: 'Ash Sharqiyah North Governorate', baseFee: 12, wilayats: [{ ar: 'إبراء', en: 'Ibra' }, { ar: 'المضيبي', en: 'Al Mudaybi' }, { ar: 'سناو', en: 'Sinaw' }, { ar: 'بدية', en: 'Bidiyah' }, { ar: 'القابل', en: 'Al Qabil' }, { ar: 'وادي بني خالد', en: 'Wadi Bani Khalid' }, { ar: 'دماء والطائيين', en: 'Dima Wa At Taiyyin' }] },
+        { ar: 'محافظة جنوب الشرقية', en: 'Ash Sharqiyah South Governorate', baseFee: 14, wilayats: [{ ar: 'صور', en: 'Sur' }, { ar: 'الكامل والوافي', en: 'Al Kamil Wa Al Wafi' }, { ar: 'جعلان بني بوحسن', en: 'Jaalan Bani Bu Hasan' }, { ar: 'جعلان بني بوعلي', en: 'Jaalan Bani Bu Ali' }, { ar: 'مصيرة', en: 'Masirah' }] },
+        { ar: 'محافظة الوسطى', en: 'Al Wusta Governorate', baseFee: 18, wilayats: [{ ar: 'هيماء', en: 'Hayma' }, { ar: 'الدقم', en: 'Ad Duqm' }, { ar: 'محوت', en: 'Mahut' }, { ar: 'الجازر', en: 'Al Jazir' }] },
+        { ar: 'محافظة ظفار', en: 'Dhofar Governorate', baseFee: 22, wilayats: [{ ar: 'صلالة', en: 'Salalah' }, { ar: 'طاقة', en: 'Taqah' }, { ar: 'مرباط', en: 'Mirbat' }, { ar: 'ثمريت', en: 'Thumrayt' }, { ar: 'سدح', en: 'Sadah' }, { ar: 'رخيوت', en: 'Rakhyut' }, { ar: 'ضلكوت', en: 'Dhalkut' }, { ar: 'مقشن', en: 'Muqshin' }, { ar: 'شليم وجزر الحلانيات', en: 'Shalim & Al Hallaniyat' }, { ar: 'المزيونة', en: 'Al Mazyunah' }] },
+        { ar: 'محافظة مسندم', en: 'Musandam Governorate', baseFee: 20, wilayats: [{ ar: 'خصب', en: 'Khasab' }, { ar: 'بخا', en: 'Bukha' }, { ar: 'دبا', en: 'Diba' }, { ar: 'مدحاء', en: 'Madha' }] }
+      ];
+
+      const I18N = {
+        ar: {
+          brandTitle: 'الصيغة الثلاثية للمنتجات اللاصقة',
+          brandSubtitle: 'FORMULA-3 ADHESIVE PRODUCTS • صنع في عُمان (بركاء)',
+          sampleInvoiceBtn: 'معاينة الفاتورة',
+          distributorBtn: 'انضم كموزع',
+          salesModeBtn: 'وضع المبيعات',
+          salesModeExit: 'إنهاء وضع المبيعات',
+          langBtn: 'EN',
+          heroBadge: 'مصنع بركاء — سلطنة عُمان',
+          heroTitle: 'مواد البناء واللصق والعزل بجودة عالمية',
+          heroDesc: 'اختر منتجاتك وعبواتك مباشرة من المصنع، وادفع أونلاين أو اطلب عبر مندوب المبيعات، مع خيار الاستلام من المصنع أو التوصيل لجميع ولايات السلطنة.',
+          statProductsLabel: 'منتج معتمد',
+          statWilayatsLabel: 'ولاية بالتوصيل',
+          statOmaniLabel: 'صناعة عُمانية',
+          searchPlaceholder: 'ابحث باسم المنتج أو الاستخدام...',
+          addBtn: 'أضف للسلة',
+          uploadPhotoBtn: 'تغيير الصورة',
+          cartTitle: 'سلة المشتريات',
+          emptyCart: 'السلة فارغة — أضف منتجات للبدء.',
+          lblSubtotal: 'المجموع الفرعي',
+          lblWeight: 'إجمالي الوزن',
+          lblDeliveryFee: 'رسوم التوصيل',
+          lblVat: 'ضريبة القيمة المضافة (5%)',
+          lblGrandTotal: 'الإجمالي النهائي',
+          pickup: 'استلام من المصنع',
+          delivery: 'توصيل للعميل',
+          lblSalesRep: 'اسم مندوب المبيعات *',
+          lblCustomerName: 'اسم العميل / الشركة *',
+          lblCustomerPhone: 'رقم الهاتف *',
+          lblPickupDate: 'تاريخ الاستلام *',
+          lblPickupSlot: 'الفترة',
+          lblGov: 'المحافظة *',
+          lblWilayat: 'الولاية *',
+          lblPropType: 'نوع العقار',
+          lblArea: 'المنطقة / القرية',
+          lblStreet: 'الشارع',
+          lblBuilding: 'رقم المنزل / المحل / القطعة',
+          lblWay: 'رقم السكة',
+          lblLandmark: 'أقرب معلم',
+          lblMaps: 'رابط خرائط جوجل (اختياري)',
+          lblNotes: 'ملاحظات للسائق',
+          lblPayment: 'طريقة الدفع',
+          submitOrder: 'إتمام الطلب وإصدار الفاتورة',
+          submitSalesOrder: 'إرسال طلب المبيعات (بدون دفع أونلاين)',
+          salesBanner: 'وضع مناديب المبيعات مفعّل — الطلبات تُسجّل بدون دفع إلكتروني (آجل / على الحساب).',
+          historyTitle: 'سجل الطلبات',
+          emptyHistory: 'لا توجد طلبات مسجلة بعد.',
+          viewInvoice: 'عرض الفاتورة',
+          print: 'طباعة الفاتورة',
+          close: 'إغلاق',
+          currency: 'ر.ع',
+          kg: 'كجم',
+          invoiceTitle: 'فاتورة العميل / إيصال طلب',
+          colItem: 'الصنف والعبوة',
+          colQty: 'الكمية',
+          colUnit: 'سعر الوحدة',
+          colTotal: 'الإجمالي',
+          paidBadge: 'مدفوع إلكترونياً',
+          salesBadge: 'بدون دفع (مندوب مبيعات)',
+          pickupCodeTitle: 'رمز الاستلام من المصنع (بركاء)',
+          deliveryTo: 'التوصيل إلى:',
+          addedToast: 'تمت الإضافة إلى السلة',
+          photoUpdatedToast: 'تم تحديث صورة المنتج',
+          orderSuccessToast: (id) => `تم تسجيل الطلب #${id} بنجاح`,
+          pinWrong: 'رمز الدخول غير صحيح',
+          distTitle: 'انضم كمحل / موزع معتمد لمنتجات FAP',
+          distDesc: 'هل تملك محل مواد بناء أو مستودعاً في سلطنة عُمان؟ سجل بياناتك وسيتواصل معك فريق المبيعات لتزويدك بأسعار الجملة والكتالوج المعتمد.',
+          lblDistShopName: 'اسم المحل / الشركة *',
+          lblDistOwnerName: 'اسم المالك / المسؤول *',
+          lblDistPhone: 'رقم الهاتف / واتساب *',
+          lblDistCr: 'رقم السجل التجاري (اختياري)',
+          lblDistGov: 'المحافظة *',
+          lblDistWilayat: 'الولاية / المنطقة *',
+          lblDistNotes: 'المنتجات المطلوبة أو ملاحظات إضافية',
+          distSubmitBtn: 'إرسال طلب الانضمام كموزع',
+          distSuccessToast: 'تم استلام طلب الانضمام كموزع بنجاح'
+        },
+        en: {
+          brandTitle: 'FORMULA-3 ADHESIVE PRODUCTS',
+          brandSubtitle: 'الصيغة الثلاثية للمنتجات اللاصقة • Made in Oman (Barka)',
+          sampleInvoiceBtn: 'Preview Invoice',
+          distributorBtn: 'Join as Distributor',
+          salesModeBtn: 'Sales Mode',
+          salesModeExit: 'Exit Sales Mode',
+          langBtn: 'عربي',
+          heroBadge: 'Barka Factory — Sultanate of Oman',
+          heroTitle: 'World-Class Adhesives, Waterproofing & Coatings',
+          heroDesc: 'Choose products and packs directly from the factory. Pay online or submit via Sales Rep with Factory Pickup or Delivery to all Omani wilayats.',
+          statProductsLabel: 'Certified Products',
+          statWilayatsLabel: 'Wilayats Covered',
+          statOmaniLabel: 'Made in Oman',
+          searchPlaceholder: 'Search by product name or usage...',
+          addBtn: 'Add to Cart',
+          uploadPhotoBtn: 'Set Photo',
+          cartTitle: 'Shopping Cart',
+          emptyCart: 'Your cart is empty — add products to begin.',
+          lblSubtotal: 'Subtotal',
+          lblWeight: 'Total Weight',
+          lblDeliveryFee: 'Delivery Fee',
+          lblVat: 'VAT (5%)',
+          lblGrandTotal: 'Grand Total',
+          pickup: 'Factory Pickup',
+          delivery: 'Delivery',
+          lblSalesRep: 'Sales Rep Name *',
+          lblCustomerName: 'Customer / Company Name *',
+          lblCustomerPhone: 'Phone Number *',
+          lblPickupDate: 'Pickup Date *',
+          lblPickupSlot: 'Time Slot',
+          lblGov: 'Governorate *',
+          lblWilayat: 'Wilayat *',
+          lblPropType: 'Property Type',
+          lblArea: 'Area / Village',
+          lblStreet: 'Street',
+          lblBuilding: 'House / Shop / Plot No.',
+          lblWay: 'Way No.',
+          lblLandmark: 'Nearest Landmark',
+          lblMaps: 'Google Maps Link (optional)',
+          lblNotes: 'Driver Notes',
+          lblPayment: 'Payment Method',
+          submitOrder: 'Complete Order & Issue Invoice',
+          submitSalesOrder: 'Submit Sales Order (No Online Payment)',
+          salesBanner: 'Sales Rep Mode Active — Orders are submitted without online payment (On Account / Credit).',
+          historyTitle: 'Order History',
+          emptyHistory: 'No orders recorded yet.',
+          viewInvoice: 'View Invoice',
+          print: 'Print Invoice',
+          close: 'Close',
+          currency: 'OMR',
+          kg: 'kg',
+          invoiceTitle: 'Customer Invoice / Order Receipt',
+          colItem: 'Item & Pack',
+          colQty: 'Qty',
+          colUnit: 'Unit Price',
+          colTotal: 'Total',
+          paidBadge: 'PAID ONLINE',
+          salesBadge: 'UNPAID (SALES REP)',
+          pickupCodeTitle: 'Factory Pickup Code (Barka)',
+          deliveryTo: 'Delivery To:',
+          addedToast: 'Added to cart',
+          photoUpdatedToast: 'Product image updated',
+          orderSuccessToast: (id) => `Order #${id} submitted successfully`,
+          pinWrong: 'Invalid Sales Rep PIN',
+          distTitle: 'Join as an Authorized FAP Shop / Distributor',
+          distDesc: 'Own a building materials shop or warehouse in Oman? Submit your details and our sales team will contact you with wholesale pricing.',
+          lblDistShopName: 'Shop / Company Name *',
+          lblDistOwnerName: 'Owner / Contact Name *',
+          lblDistPhone: 'Phone / WhatsApp *',
+          lblDistCr: 'CR Number (optional)',
+          lblDistGov: 'Governorate *',
+          lblDistWilayat: 'Wilayat / Area *',
+          lblDistNotes: 'Requested products or notes',
+          distSubmitBtn: 'Submit Distributor Application',
+          distSuccessToast: 'Distributor application submitted successfully'
+        }
+      };
+
+      const state = {
+        lang: 'ar',
+        category: 'all',
+        search: '',
+        fulfillment: 'pickup',
+        salesMode: false,
+        cart: [],
+        orders: [],
+        distributorRequests: [],
+        customImages: {},
+        pendingImageProductId: null,
+        lastReceipt: null
+      };
+
+      try {
+        const savedLang = localStorage.getItem('fap_lang');
+        if (savedLang === 'en' || savedLang === 'ar') state.lang = savedLang;
+        const savedOrders = localStorage.getItem('fap_orders');
+        if (savedOrders) state.orders = JSON.parse(savedOrders) || [];
+        const savedDist = localStorage.getItem('fap_dist_requests');
+        if (savedDist) state.distributorRequests = JSON.parse(savedDist) || [];
+        const savedImgs = localStorage.getItem('fap_custom_images');
+        if (savedImgs) state.customImages = JSON.parse(savedImgs) || {};
+      } catch (e) {
+        console.warn('Storage unavailable', e);
+      }
+
+      const $ = (id) => document.getElementById(id);
+      const t = () => I18N[state.lang];
+      const fmt = (n) => `${Number(n || 0).toFixed(3)} ${t().currency}`;
+
+      function showToast(msg) {
+        const el = $('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => el.classList.remove('show'), 2500);
+      }
+
+      function populateGovernorates() {
+        const sel = $('governorateSelect');
+        const distSel = $('distGov');
+        const optionsHtml = OMAN_REGIONS.map((g, i) => `<option value="${i}">${g[state.lang]}</option>`).join('');
+        sel.innerHTML = optionsHtml;
+        if (distSel) distSel.innerHTML = optionsHtml;
+        populateWilayats();
+      }
+
+      function populateWilayats() {
+        const gIdx = parseInt($('governorateSelect').value, 10) || 0;
+        const region = OMAN_REGIONS[gIdx] || OMAN_REGIONS[0];
+        $('wilayatSelect').innerHTML = region.wilayats.map((w, i) => `<option value="${i}">${w[state.lang]}</option>`).join('');
+      }
+
+      function applyLanguage() {
+        const tr = t();
+        document.documentElement.lang = state.lang;
+        document.documentElement.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
+        $('brandTitle').textContent = tr.brandTitle;
+        $('brandSubtitle').textContent = tr.brandSubtitle;
+        $('distributorBtn').textContent = tr.distributorBtn;
+        $('closeDistributorModalBtn').textContent = tr.close;
+        $('salesModeBtn').textContent = state.salesMode ? tr.salesModeExit : tr.salesModeBtn;
+        $('salesModeBtn').className = state.salesMode ? 'btn btn-sales-active' : 'btn btn-dark';
+        $('langToggleBtn').textContent = tr.langBtn;
+        $('distTitle').textContent = tr.distTitle;
+        $('distDesc').textContent = tr.distDesc;
+        $('lblDistShopName').textContent = tr.lblDistShopName;
+        $('lblDistOwnerName').textContent = tr.lblDistOwnerName;
+        $('lblDistPhone').textContent = tr.lblDistPhone;
+        $('lblDistCr').textContent = tr.lblDistCr;
+        $('lblDistGov').textContent = tr.lblDistGov;
+        $('lblDistWilayat').textContent = tr.lblDistWilayat;
+        $('lblDistNotes').textContent = tr.lblDistNotes;
+        $('distSubmitBtn').textContent = tr.distSubmitBtn;
+        $('lblVat').textContent = tr.lblVat;
+        $('lblGrandTotal').textContent = tr.lblGrandTotal;
+        $('modePickupBtn').textContent = tr.pickup;
+        $('modeDeliveryBtn').textContent = tr.delivery;
+        $('lblSalesRep').textContent = tr.lblSalesRep;
+        $('lblCustomerName').textContent = tr.lblCustomerName;
+        $('lblCustomerPhone').textContent = tr.lblCustomerPhone;
+        $('lblPickupDate').textContent = tr.lblPickupDate;
+        $('lblPickupSlot').textContent = tr.lblPickupSlot;
+        $('lblGov').textContent = tr.lblGov;
+        $('lblWilayat').textContent = tr.lblWilayat;
+        $('lblPropType').textContent = tr.lblPropType;
+        $('lblArea').textContent = tr.lblArea;
+        $('lblStreet').textContent = tr.lblStreet;
+        $('lblBuilding').textContent = tr.lblBuilding;
+        $('lblWay').textContent = tr.lblWay;
+        $('lblLandmark').textContent = tr.lblLandmark;
+        $('lblMaps').textContent = tr.lblMaps;
+        $('lblNotes').textContent = tr.lblNotes;
+        $('lblPayment').textContent = tr.lblPayment;
+        $('salesBanner').textContent = tr.salesBanner;
+        $('salesBanner').style.display = state.salesMode ? 'block' : 'none';
+        $('salesRepField').style.display = state.salesMode ? 'block' : 'none';
+        $('paymentMethodGroup').style.display = state.salesMode ? 'none' : 'block';
+        $('submitOrderBtn').textContent = state.salesMode ? tr.submitSalesOrder : tr.submitOrder;
+        $('historyTitle').textContent = tr.historyTitle;
+        populateGovernorates();
+        renderCategories();
+        renderProducts();
+        renderCart();
+        renderOrderHistory();
+        renderDistributorRequests();
+        if (state.lastReceipt) renderReceipt(state.lastReceipt);
+      }
+
+      function renderCategories() {
+        $('categoriesBar').innerHTML = CATEGORIES.map((c) =>
+          `<button type="button" class="cat-btn ${state.category === c.id ? 'active' : ''}" data-cat="${c.id}">${c[state.lang]}</button>`
+        ).join('');
+      }
+
+      const PRODUCT_VISUALS = {
+        cermofix: { shape: 'bag', color: '#1d4ed8', label: 'CERMOFIX' },
+        heavyfix: { shape: 'bag', color: '#7e22ce', label: 'HEAVY FIX HD' },
+        marboflex: { shape: 'bucket', color: '#9333ea', label: 'MARBOFLEX' },
+        tilefix: { shape: 'bag', color: '#0369a1', label: 'TILEFIX' },
+        latexta: { shape: 'bag', color: '#0284c7', label: 'LATEX TA' },
+        superflex: { shape: 'bag', color: '#0ea5e9', label: 'SUPERFLEX' },
+        tilejoint_ultra: { shape: 'bag', color: '#1e3a8a', label: 'TILE JOINT' },
+        epofix: { shape: 'bucket', color: '#ca8a04', label: 'EPOFIX' },
+        latexbond: { shape: 'jerrycan', color: '#1d4ed8', label: 'LATEX BOND' },
+        pvabond: { shape: 'jerrycan', color: '#1e40af', label: 'PVA BOND 50' },
+        bituproof: { shape: 'drum', color: '#374151', label: 'BITUPROOF' },
+        cotebe: { shape: 'bucket', color: '#1f2937', label: 'COTE BE' },
+        aquaproof: { shape: 'bucket', color: '#0284c7', label: 'AQUAPROOF' },
+        roofmaestro: { shape: 'bucket', color: '#a855f7', label: 'ROOFMAESTRO' },
+        acrocote: { shape: 'bag', color: '#0891b2', label: 'ACROCOTE' },
+        nanogrout: { shape: 'bag', color: '#0f766e', label: 'NANO GROUT' },
+        recohs: { shape: 'bag', color: '#1e3a8a', label: 'RECO HS' },
+        floorguard: { shape: 'drum', color: '#0369a1', label: 'FLOOR GUARD' },
+        thinner: { shape: 'tin', color: '#65a30d', label: 'THINNER' },
+        filler: { shape: 'bag', color: '#66b22e', label: 'FILLER' }
+      };
+
+      function getProductSvg(productId) {
+        const v = PRODUCT_VISUALS[productId] || { shape: 'bag', color: '#66b22e', label: 'FAP' };
+        if (v.shape === 'bucket') {
+          return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <rect x="24" y="18" width="72" height="12" rx="4" fill="#e2e8f0" stroke="#cbd5e1"/>
+            <path d="M28,30 L92,30 L85,104 L35,104 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <rect x="30" y="52" width="60" height="22" fill="${v.color}" rx="2"/>
+            <text x="60" y="46" text-anchor="middle" font-size="11" font-weight="900" fill="#66b22e">FAP</text>
+            <text x="60" y="66" text-anchor="middle" font-size="7.5" font-weight="800" fill="#ffffff">${v.label}</text>
+            <rect x="34" y="80" width="52" height="5" fill="#66b22e" rx="1"/>
+          </svg>`;
+        }
+        if (v.shape === 'jerrycan') {
+          return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <rect x="34" y="14" width="16" height="8" rx="2" fill="#dc2626"/>
+            <rect x="26" y="22" width="68" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+            <rect x="52" y="28" width="26" height="10" rx="4" fill="#e2e8f0"/>
+            <rect x="32" y="48" width="56" height="44" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+            <text x="60" y="64" text-anchor="middle" font-size="11" font-weight="900" fill="#66b22e">FAP</text>
+            <rect x="36" y="70" width="48" height="14" rx="2" fill="${v.color}"/>
+            <text x="60" y="80" text-anchor="middle" font-size="6.5" font-weight="800" fill="#ffffff">${v.label}</text>
+          </svg>`;
+        }
+        if (v.shape === 'drum') {
+          return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <rect x="26" y="16" width="68" height="90" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+            <rect x="26" y="16" width="68" height="12" rx="3" fill="${v.color}"/>
+            <rect x="26" y="46" width="68" height="28" fill="${v.color}"/>
+            <text x="60" y="40" text-anchor="middle" font-size="11" font-weight="900" fill="#66b22e">FAP</text>
+            <text x="60" y="63" text-anchor="middle" font-size="8" font-weight="800" fill="#ffffff">${v.label}</text>
+            <rect x="26" y="92" width="68" height="14" rx="3" fill="#3d4346"/>
+          </svg>`;
+        }
+        if (v.shape === 'tin') {
+          return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="44" cy="20" rx="10" ry="4" fill="${v.color}"/>
+            <rect x="28" y="20" width="64" height="86" rx="4" fill="#ffffff" stroke="${v.color}" stroke-width="3"/>
+            <rect x="28" y="20" width="64" height="18" fill="${v.color}"/>
+            <rect x="28" y="88" width="64" height="18" fill="${v.color}"/>
+            <text x="60" y="58" text-anchor="middle" font-size="13" font-weight="900" fill="#66b22e">FAP</text>
+            <text x="60" y="72" text-anchor="middle" font-size="8.5" font-weight="800" fill="#1e3a8a">${v.label}</text>
+          </svg>`;
+        }
+        return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <rect x="26" y="14" width="68" height="92" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+          <path d="M26,22 L94,22 M26,98 L94,98" stroke="#e2e8f0" stroke-width="2"/>
+          <text x="60" y="42" text-anchor="middle" font-size="13" font-weight="900" fill="#66b22e">FAP</text>
+          <rect x="30" y="52" width="60" height="22" rx="2" fill="${v.color}"/>
+          <text x="60" y="66" text-anchor="middle" font-size="7.5" font-weight="800" fill="#ffffff">${v.label}</text>
+          <rect x="30" y="78" width="60" height="6" rx="1" fill="#66b22e"/>
+        </svg>`;
+      }
+
+      function renderProducts() {
+        const q = state.search.trim().toLowerCase();
+        const filtered = PRODUCTS.filter((p) => {
+          const matchCat = state.category === 'all' || p.cat === state.category;
+          const matchQ = !q || p.name.toLowerCase().includes(q) || p.desc.ar.toLowerCase().includes(q) || p.desc.en.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+        $('statProducts').textContent = PRODUCTS.length + '+';
+        $('productsGrid').innerHTML = filtered.map((p) => {
+          const catObj = CATEGORIES.find((c) => c.id === p.cat);
+          const packOpts = p.packs.map((pk, idx) => `<option value="${idx}">${pk[state.lang]} — ${fmt(pk.price)}</option>`).join('');
+          const customSrc = state.customImages[p.id];
+          const src = customSrc || p.image;
+          const photoTag = customSrc
+            ? `<span style="position:absolute;top:6px;right:6px;background:rgba(22,163,74,0.9);color:#fff;font-size:10px;font-weight:700;padding:2px 7px;border-radius:999px;">${state.lang === 'ar' ? 'محفوظ' : 'Saved'}</span>`
+            : (p.hasUploadedPhoto ? `<span style="position:absolute;top:6px;right:6px;background:rgba(34,38,41,0.75);color:#fff;font-size:10px;font-weight:700;padding:2px 7px;border-radius:999px;">images/</span>` : '');
+          const mediaHtml = src
+            ? `<img src="${src}" alt="${p.name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" /><div style="display:none;width:100%;height:100%;">${getProductSvg(p.id)}</div>`
+            : getProductSvg(p.id);
+          return `<article class="product-card" data-pid="${p.id}">
+            <div class="product-media">
+              ${mediaHtml}
+              ${photoTag}
+              <button type="button" class="upload-photo-btn" data-upload="${p.id}">${t().uploadPhotoBtn}</button>
+            </div>
+            <span class="product-cat-badge">${catObj ? catObj[state.lang] : p.cat}</span>
+            <h4 class="product-name">${p.name}</h4>
+            <p class="product-desc">${p.desc[state.lang]}</p>
+            <select class="select pack-select">${packOpts}</select>
+            <div class="product-price">${fmt(p.packs[0].price)}</div>
+            <div class="qty-add-row">
+              <input type="number" class="input qty-input" min="1" value="1" />
+              <button type="button" class="btn btn-primary add-cart-btn">${t().addBtn}</button>
+            </div>
+          </article>`;
+        }).join('');
+      }
+
+      function computeTotals() {
+        let subtotal = 0;
+        let totalWeight = 0;
+        const items = state.cart.map((c) => {
+          const product = PRODUCTS.find((p) => p.id === c.productId);
+          const pack = product.packs[c.packIdx];
+          const lineTotal = pack.price * c.qty;
+          subtotal += lineTotal;
+          totalWeight += pack.weight * c.qty;
+          return { product, pack, qty: c.qty, lineTotal };
+        });
+        let deliveryFee = 0;
+        if (state.fulfillment === 'delivery' && items.length > 0) {
+          const gIdx = parseInt($('governorateSelect').value, 10) || 0;
+          const base = (OMAN_REGIONS[gIdx] || OMAN_REGIONS[0]).baseFee;
+          const weightFee = totalWeight > 100 ? Math.ceil((totalWeight - 100) / 100) * 2.5 : 0;
+          deliveryFee = base + weightFee;
+        }
+        const taxableAmount = subtotal + deliveryFee;
+        const vatAmount = taxableAmount * VAT_RATE;
+        return { items, subtotal, totalWeight, deliveryFee, vatAmount, grandTotal: taxableAmount + vatAmount };
+      }
+
+      function renderCart() {
+        const tr = t();
+        const totals = computeTotals();
+        $('cartCountBadge').textContent = state.cart.reduce((s, i) => s + i.qty, 0);
+        if (totals.items.length === 0) {
+          $('cartItemsContainer').innerHTML = `<div class="cart-empty">${tr.emptyCart}</div>`;
+        } else {
+          $('cartItemsContainer').innerHTML = totals.items.map((it, idx) =>
+            `<div class="cart-item">
+              <div class="cart-item-info">
+                <strong>${it.product.name}</strong>
+                <span>${it.pack[state.lang]} • ${fmt(it.lineTotal)}</span>
+              </div>
+              <div class="cart-controls">
+                <button type="button" class="mini-btn" data-act="dec" data-idx="${idx}">-</button>
+                <strong>${it.qty}</strong>
+                <button type="button" class="mini-btn" data-act="inc" data-idx="${idx}">+</button>
+                <button type="button" class="mini-btn" style="color:var(--danger);" data-act="del" data-idx="${idx}">×</button>
+              </div>
+            </div>`
+          ).join('');
+        }
+        $('valSubtotal').textContent = fmt(totals.subtotal);
+        $('valWeight').textContent = `${totals.totalWeight} ${tr.kg}`;
+        $('valDeliveryFee').textContent = fmt(totals.deliveryFee);
+        $('valVat').textContent = fmt(totals.vatAmount);
+        $('valGrandTotal').textContent = fmt(totals.grandTotal);
+      }
+
+      function setFulfillment(mode) {
+        state.fulfillment = mode;
+        $('modePickupBtn').classList.toggle('active', mode === 'pickup');
+        $('modeDeliveryBtn').classList.toggle('active', mode === 'delivery');
+        $('pickupFields').style.display = mode === 'pickup' ? 'block' : 'none';
+        $('deliveryFields').style.display = mode === 'delivery' ? 'block' : 'none';
+        renderCart();
+      }
+
+      function buildInvoiceHTML(order) {
+        const tr = t();
+        const badge = order.isSalesOrder ? tr.salesBadge : tr.paidBadge;
+        const rows = order.items.map((it) => `<tr>
+          <td><strong>${it.name}</strong><div style="font-size:11px;color:var(--text-muted);">${it.pack}</div></td>
+          <td>${it.qty}</td>
+          <td>${fmt(it.unitPrice)}</td>
+          <td><strong>${fmt(it.lineTotal)}</strong></td>
+        </tr>`).join('');
+
+        const fulfill = order.fulfillment === 'pickup'
+          ? `<div class="pickup-code-box"><span>${tr.pickupCodeTitle}</span><strong>${order.pickupCode}</strong><div style="font-size:11.5px;">${order.pickupDate || ''} ${order.pickupSlot || ''}</div></div>`
+          : `<div class="info-box"><strong>${tr.deliveryTo}</strong> ${order.governorate} — ${order.wilayat}<br/>${order.area || ''} ${order.street ? '• ' + order.street : ''} ${order.buildingNo ? '• ' + order.buildingNo : ''} ${order.wayNo ? '• ' + order.wayNo : ''}</div>`;
+
+        return `<div class="invoice-header-meta">
+          <div>
+            <span class="receipt-badge">${badge}</span>
+            <h3 style="margin:2px 0;font-size:17px;">${tr.invoiceTitle} — #${order.id}</h3>
+            <div style="font-size:11px;color:var(--text-muted);">${order.createdAt}</div>
+          </div>
+          <div class="invoice-company-mini">
+            <strong>${tr.brandTitle}</strong><br/>
+            <span style="color:var(--primary);font-style:italic;font-weight:700;">Trust with strong bond</span><br/>
+            Barka, Sultanate of Oman<br/>
+            Tel: +968 26881266
+          </div>
+        </div>
+        ${order.isSalesOrder && order.salesRepName ? `<div style="font-size:12.5px;margin-bottom:4px;"><strong>${tr.lblSalesRep}:</strong> ${order.salesRepName}</div>` : ''}
+        <div style="font-size:12.5px;margin-bottom:8px;"><strong>${tr.lblCustomerName}:</strong> ${order.customerName} (${order.customerPhone})</div>
+        ${fulfill}
+        <table class="invoice-table">
+          <thead><tr><th>${tr.colItem}</th><th>${tr.colQty}</th><th>${tr.colUnit}</th><th>${tr.colTotal}</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+        <div class="summary-box">
+          <div class="summary-row"><span>${tr.lblSubtotal}</span><strong>${fmt(order.subtotal)}</strong></div>
+          <div class="summary-row"><span>${tr.lblDeliveryFee}</span><strong>${fmt(order.deliveryFee)}</strong></div>
+          <div class="summary-row"><span>${tr.lblVat}</span><strong>${fmt(order.vatAmount)}</strong></div>
+          <div class="summary-row total"><span>${tr.lblGrandTotal}</span><span>${fmt(order.grandTotal)}</span></div>
+        </div>`;
+      }
+
+      function openInvoiceModal(order) {
+        const tr = t();
+        $('invoiceModalContent').innerHTML = buildInvoiceHTML(order);
+        $('invoiceModalActions').innerHTML =
+          `<button type="button" class="btn btn-primary" style="flex:1;" id="mPrintBtn">${tr.print}</button>
+           <button type="button" class="btn btn-outline" style="flex:1;" id="mCloseBtn">${tr.close}</button>`;
+        $('invoiceModal').classList.add('open');
+        $('mPrintBtn').onclick = () => window.print();
+        $('mCloseBtn').onclick = () => $('invoiceModal').classList.remove('open');
+      }
+
+      function renderReceipt(order) {
+        if (!order) { $('receiptSection').style.display = 'none'; return; }
+        const tr = t();
+        $('receiptSection').style.display = 'block';
+        $('receiptSection').innerHTML = `<div class="receipt-card">${buildInvoiceHTML(order)}
+          <div class="no-print" style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline" id="rPreviewBtn" style="flex:1;">${tr.sampleInvoiceBtn}</button>
+            <button type="button" class="btn btn-primary" id="rCloseBtn" style="flex:1;">${tr.close}</button>
+          </div>
+        </div>`;
+        $('rPreviewBtn').onclick = () => openInvoiceModal(order);
+        $('rCloseBtn').onclick = () => { state.lastReceipt = null; $('receiptSection').style.display = 'none'; };
+      }
+
+      function renderOrderHistory() {
+        const tr = t();
+        $('ordersCountBadge').textContent = state.orders.length;
+        if (state.orders.length === 0) {
+          $('orderHistoryList').innerHTML = `<div class="cart-empty">${tr.emptyHistory}</div>`;
+          return;
+        }
+        $('orderHistoryList').innerHTML = state.orders.map((ord, idx) =>
+          `<div class="history-item">
+            <div class="history-top">
+              <span>#${ord.id} • ${ord.customerName} ${ord.isSalesOrder ? `<span class="pill-sales">${ord.salesRepName || 'Sales'}</span>` : ''}</span>
+              <span style="color:var(--primary-hover);">${fmt(ord.grandTotal)}</span>
+            </div>
+            <div style="font-size:11.5px;color:var(--text-muted);margin-top:3px;">${ord.createdAt}</div>
+            <div style="margin-top:6px;display:flex;justify-content:flex-end;">
+              <button type="button" class="btn btn-outline open-hist-btn" data-idx="${idx}" style="padding:4px 10px;font-size:11px;">${tr.viewInvoice}</button>
+            </div>
+          </div>`
+        ).join('');
+      }
+
+      function renderDistributorRequests() {
+        const listEl = $('distRequestsList');
+        if (!listEl) return;
+        if (state.distributorRequests.length === 0) {
+          listEl.innerHTML = '';
+          return;
+        }
+        listEl.innerHTML = state.distributorRequests.map((req) =>
+          `<div class="history-item">
+            <div class="history-top">
+              <span>${req.shopName} (${req.ownerName})</span>
+              <span style="color:var(--primary-hover);">${req.governorate} — ${req.wilayat}</span>
+            </div>
+            <div style="font-size:11.5px;color:var(--text-muted);margin-top:3px;">${req.phone} ${req.crNumber ? '• CR: ' + req.crNumber : ''} • ${req.createdAt}</div>
+          </div>`
+        ).join('');
+      }
+
+      // Events
+      $('distributorBtn').onclick = () => {
+        renderDistributorRequests();
+        $('distributorModal').classList.add('open');
+      };
+
+      $('closeDistributorModalBtn').onclick = () => {
+        $('distributorModal').classList.remove('open');
+      };
+
+      $('distributorModal').onclick = (e) => {
+        if (e.target === $('distributorModal')) $('distributorModal').classList.remove('open');
+      };
+
+      $('distributorForm').onsubmit = (e) => {
+        e.preventDefault();
+        const gIdx = parseInt($('distGov').value, 10) || 0;
+        const region = OMAN_REGIONS[gIdx] || OMAN_REGIONS[0];
+        const record = {
+          id: 'DIST-' + Math.floor(1000 + Math.random() * 9000),
+          createdAt: new Date().toLocaleString(state.lang === 'ar' ? 'ar-OM' : 'en-US'),
+          shopName: $('distShopName').value.trim(),
+          ownerName: $('distOwnerName').value.trim(),
+          phone: $('distPhone').value.trim(),
+          crNumber: $('distCrNumber').value.trim(),
+          governorate: region[state.lang],
+          wilayat: $('distWilayat').value.trim(),
+          notes: $('distNotes').value.trim()
+        };
+        state.distributorRequests.unshift(record);
+        try { localStorage.setItem('fap_dist_requests', JSON.stringify(state.distributorRequests)); } catch (err) {}
+        $('distributorForm').reset();
+        renderDistributorRequests();
+        showToast(t().distSuccessToast);
+      };
+
+      $('langToggleBtn').onclick = () => {
+        state.lang = state.lang === 'ar' ? 'en' : 'ar';
+        try { localStorage.setItem('fap_lang', state.lang); } catch (e) {}
+        applyLanguage();
+      };
+
+      $('salesModeBtn').onclick = () => {
+        if (state.salesMode) {
+          state.salesMode = false;
+          applyLanguage();
+          return;
+        }
+        $('salesPinInput').value = '';
+        $('salesPinModal').classList.add('open');
+      };
+
+      $('confirmPinBtn').onclick = () => {
+        if ($('salesPinInput').value.trim() === SALES_PIN) {
+          state.salesMode = true;
+          $('salesPinModal').classList.remove('open');
+          applyLanguage();
+        } else {
+          showToast(t().pinWrong);
+        }
+      };
+
+      $('cancelPinBtn').onclick = () => $('salesPinModal').classList.remove('open');
+
+      $('searchInput').oninput = (e) => { state.search = e.target.value; renderProducts(); };
+
+      $('categoriesBar').onclick = (e) => {
+        const btn = e.target.closest('.cat-btn');
+        if (!btn) return;
+        state.category = btn.dataset.cat;
+        renderCategories();
+        renderProducts();
+      };
+
+      $('productsGrid').onchange = (e) => {
+        if (!e.target.classList.contains('pack-select')) return;
+        const card = e.target.closest('.product-card');
+        const product = PRODUCTS.find((p) => p.id === card.dataset.pid);
+        const pack = product.packs[parseInt(e.target.value, 10) || 0];
+        card.querySelector('.product-price').textContent = fmt(pack.price);
+      };
+
+      $('productsGrid').onclick = (e) => {
+        const uploadBtn = e.target.closest('.upload-photo-btn');
+        if (uploadBtn) {
+          state.pendingImageProductId = uploadBtn.dataset.upload;
+          $('productImagePicker').value = '';
+          $('productImagePicker').click();
+          return;
+        }
+        if (!e.target.classList.contains('add-cart-btn')) return;
+        const card = e.target.closest('.product-card');
+        const productId = card.dataset.pid;
+        const packIdx = parseInt(card.querySelector('.pack-select').value, 10) || 0;
+        const qty = Math.max(1, parseInt(card.querySelector('.qty-input').value, 10) || 1);
+        const existing = state.cart.find((i) => i.productId === productId && i.packIdx === packIdx);
+        if (existing) existing.qty += qty;
+        else state.cart.push({ productId, packIdx, qty });
+        renderCart();
+        showToast(t().addedToast);
+      };
+
+      $('productImagePicker').onchange = (e) => {
+        const file = e.target.files && e.target.files[0];
+        const pid = state.pendingImageProductId;
+        if (!file || !pid) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          state.customImages[pid] = reader.result;
+          try { localStorage.setItem('fap_custom_images', JSON.stringify(state.customImages)); } catch (err) {}
+          renderProducts();
+          showToast(t().photoUpdatedToast);
+        };
+        reader.readAsDataURL(file);
+      };
+
+      $('cartItemsContainer').onclick = (e) => {
+        const btn = e.target.closest('.mini-btn');
+        if (!btn) return;
+        const idx = parseInt(btn.dataset.idx, 10);
+        const act = btn.dataset.act;
+        if (act === 'inc') state.cart[idx].qty++;
+        if (act === 'dec') { state.cart[idx].qty--; if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1); }
+        if (act === 'del') state.cart.splice(idx, 1);
+        renderCart();
+      };
+
+      $('modePickupBtn').onclick = () => setFulfillment('pickup');
+      $('modeDeliveryBtn').onclick = () => setFulfillment('delivery');
+      $('governorateSelect').onchange = () => { populateWilayats(); renderCart(); };
+
+      $('orderHistoryList').onclick = (e) => {
+        const btn = e.target.closest('.open-hist-btn');
+        if (!btn) return;
+        const ord = state.orders[parseInt(btn.dataset.idx, 10)];
+        if (ord) openInvoiceModal(ord);
+      };
+
+      $('invoiceModal').onclick = (e) => {
+        if (e.target === $('invoiceModal')) $('invoiceModal').classList.remove('open');
+      };
+
+      $('salesPinModal').onclick = (e) => {
+        if (e.target === $('salesPinModal')) $('salesPinModal').classList.remove('open');
+      };
+
+      $('checkoutForm').onsubmit = (e) => {
+        e.preventDefault();
+        const totals = computeTotals();
+        if (totals.items.length === 0) { showToast(t().emptyCart); return; }
+        const gIdx = parseInt($('governorateSelect').value, 10) || 0;
+        const wIdx = parseInt($('wilayatSelect').value, 10) || 0;
+        const region = OMAN_REGIONS[gIdx] || OMAN_REGIONS[0];
+        const wilayat = region.wilayats[wIdx] || region.wilayats[0];
+        const id = 'FAP-' + Math.floor(10000 + Math.random() * 90000);
+        const order = {
+          id,
+          createdAt: new Date().toLocaleString(state.lang === 'ar' ? 'ar-OM' : 'en-US'),
+          isSalesOrder: state.salesMode,
+          salesRepName: state.salesMode ? $('salesRepName').value.trim() : null,
+          customerName: $('customerName').value.trim(),
+          customerPhone: $('customerPhone').value.trim(),
+          fulfillment: state.fulfillment,
+          pickupCode: state.fulfillment === 'pickup' ? 'FAP-' + Math.floor(100000 + Math.random() * 900000) : null,
+          pickupDate: state.fulfillment === 'pickup' ? $('pickupDate').value : null,
+          pickupSlot: state.fulfillment === 'pickup' ? $('pickupSlot').value : null,
+          governorate: region[state.lang],
+          wilayat: wilayat[state.lang],
+          area: $('areaInput').value.trim(),
+          street: $('streetInput').value.trim(),
+          buildingNo: $('buildingInput').value.trim(),
+          wayNo: $('wayInput').value.trim(),
+          items: totals.items.map((it) => ({ name: it.product.name, pack: it.pack[state.lang], qty: it.qty, unitPrice: it.pack.price, lineTotal: it.lineTotal })),
+          subtotal: totals.subtotal,
+          deliveryFee: totals.deliveryFee,
+          vatAmount: totals.vatAmount,
+          grandTotal: totals.grandTotal
+        };
+        state.orders.unshift(order);
+        state.lastReceipt = order;
+        try { localStorage.setItem('fap_orders', JSON.stringify(state.orders)); } catch (err) {}
+        state.cart = [];
+        $('checkoutForm').reset();
+        setFulfillment('pickup');
+        renderReceipt(order);
+        renderOrderHistory();
+        openInvoiceModal(order);
+        showToast(t().orderSuccessToast(order.id));
+      };
+
+      // Boot
+      applyLanguage();
+    })();
+  </script>
+</body>
+</html>
